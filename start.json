@@ -1,0 +1,5 @@
+{
+  "name": "TELLIPTV - Portal MSX",
+  "version": "1.0.1",
+  "parameter": "content:https://telliptv.byethost12.com/msx/content.json"
+}
