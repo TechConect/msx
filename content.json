@@ -1,0 +1,25 @@
+{
+  "name": "TELLIPTV",
+  "version": "1.0.4",
+  "type": "pages",
+  "headline": "TELLIPTV - Escolha sua versão",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,6,4",
+    "color": "msx-red"
+  },
+  "items": [
+    {
+      "title": "TELLIPTV WEB",
+      "titleFooter": "Abrir versão Mobile",
+      "icon": "msx-white-soft:play-circle",
+      "action": "link:http://telliptv.site/web.html"
+    },
+    {
+      "title": "TELLIPTV SMART TV",
+      "titleFooter": "Abrir versão Samsung e LG",
+      "icon": "msx-white-soft:tv",
+      "action": "link:http://telliptv.site/webtv.html"
+    }
+  ]
+}
